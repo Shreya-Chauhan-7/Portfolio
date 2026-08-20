@@ -1,0 +1,3152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shreya Chauhan — AI & Software Developer</title>
+
+<meta
+  name="description"
+  content="Shreya Chauhan — AI and software developer building intelligent applications, RAG systems, web applications, and IoT systems."
+>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+  href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+  rel="stylesheet"
+>
+
+<style>
+
+/* =========================================================
+   ROOT VARIABLES
+========================================================= */
+
+:root {
+  --bg: #f5f4f0;
+  --surface: #ffffff;
+  --surface2: #faf9f6;
+
+  --text: #171715;
+  --muted: #686761;
+  --faint: #9a9991;
+
+  --line: #deddd7;
+
+  --accent: #2f6f5e;
+  --accent2: #e6efe9;
+
+  --max: 1180px;
+
+  --shadow:
+    0 14px 45px rgba(22, 22, 18, 0.055);
+}
+
+html.dark {
+
+  --bg: #111210;
+  --surface: #191a17;
+  --surface2: #1d1e1b;
+
+  --text: #f2f1eb;
+  --muted: #a5a49d;
+  --faint: #77766f;
+
+  --line: #30312c;
+
+  --accent: #83d5bb;
+  --accent2: #183028;
+
+  --shadow:
+    0 18px 55px rgba(0, 0, 0, 0.28);
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+
+  font-family: "DM Sans", sans-serif;
+
+  line-height: 1.65;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+
+  background: none;
+  border: 0;
+
+  cursor: pointer;
+}
+
+.wrap {
+  width: min(
+    var(--max),
+    calc(100% - 48px)
+  );
+
+  margin: auto;
+}
+
+
+/* =========================================================
+   TYPOGRAPHY
+========================================================= */
+
+.mono {
+  font-family: "DM Mono", monospace;
+}
+
+.display {
+  font-family: "Playfair Display", serif;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+nav {
+
+  height: 78px;
+
+  border-bottom:
+    1px solid var(--line);
+
+  position: sticky;
+  top: 0;
+
+  background:
+    color-mix(
+      in srgb,
+      var(--bg) 90%,
+      transparent
+    );
+
+  backdrop-filter: blur(14px);
+
+  z-index: 20;
+}
+
+.nav-inner {
+
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.brand {
+
+  font:
+    700 22px
+    "Playfair Display",
+    serif;
+}
+
+.nav-right {
+
+  display: flex;
+
+  gap: 10px;
+
+  align-items: center;
+}
+
+.nav-right a,
+.theme {
+
+  height: 38px;
+
+  padding: 0 13px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius: 999px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 12px;
+
+  color: var(--muted);
+
+  transition: 0.2s ease;
+}
+
+.nav-right a:hover,
+.theme:hover {
+
+  border-color: var(--accent);
+
+  color: var(--accent);
+
+  transform: translateY(-1px);
+}
+
+.theme {
+
+  width: 38px;
+
+  padding: 0;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+  padding:
+    96px
+    0
+    82px;
+
+  border-bottom:
+    1px solid var(--line);
+}
+
+.eyebrow {
+
+  font:
+    500 11px
+    "DM Mono",
+    monospace;
+
+  letter-spacing:
+    0.12em;
+
+  text-transform:
+    uppercase;
+
+  color:
+    var(--accent);
+
+  margin-bottom:
+    22px;
+}
+
+.hero-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    1.45fr
+    0.75fr;
+
+  gap:
+    70px;
+
+  align-items:
+    end;
+}
+
+.hero h1 {
+
+  font:
+    600
+    clamp(60px, 9vw, 116px)
+    / 0.9
+    "Playfair Display",
+    serif;
+
+  letter-spacing:
+    -0.055em;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero-lead {
+
+  font-size:
+    21px;
+
+  color:
+    var(--muted);
+
+  max-width:
+    700px;
+
+  margin-top:
+    30px;
+}
+
+.hero-note {
+
+  font:
+    500 12px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--faint);
+
+  line-height:
+    1.8;
+
+  border-left:
+    2px solid var(--accent);
+
+  padding-left:
+    18px;
+}
+
+.hero-actions {
+
+  display:
+    flex;
+
+  gap:
+    10px;
+
+  flex-wrap:
+    wrap;
+
+  margin-top:
+    28px;
+}
+
+.btn {
+
+  display:
+    inline-flex;
+
+  align-items:
+    center;
+
+  gap:
+    8px;
+
+  border:
+    1px solid var(--line);
+
+  padding:
+    11px 16px;
+
+  border-radius:
+    10px;
+
+  font:
+    500 12px
+    "DM Mono",
+    monospace;
+
+  transition:
+    0.2s;
+
+  background:
+    var(--surface);
+}
+
+.btn.primary {
+
+  background:
+    var(--text);
+
+  color:
+    var(--bg);
+
+  border-color:
+    var(--text);
+}
+
+.btn:hover {
+
+  transform:
+    translateY(-2px);
+
+  border-color:
+    var(--accent);
+}
+
+.btn.primary:hover {
+
+  background:
+    var(--accent);
+
+  border-color:
+    var(--accent);
+
+  color:
+    #fff;
+}
+
+.hero-tags {
+
+  display:
+    flex;
+
+  flex-wrap:
+    wrap;
+
+  gap:
+    7px;
+
+  margin-top:
+    28px;
+}
+
+.tag {
+
+  font:
+    400 11px
+    "DM Mono",
+    monospace;
+
+  padding:
+    7px 10px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    999px;
+
+  color:
+    var(--muted);
+
+  background:
+    var(--surface);
+}
+
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+section {
+
+  padding:
+    88px 0;
+
+  border-bottom:
+    1px solid var(--line);
+}
+
+.section-head {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    180px
+    1fr;
+
+  gap:
+    45px;
+
+  margin-bottom:
+    48px;
+}
+
+.section-index {
+
+  font:
+    500 11px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--accent);
+
+  letter-spacing:
+    0.1em;
+}
+
+.section-title {
+
+  font:
+    600
+    clamp(34px, 5vw, 58px)
+    / 1
+    "Playfair Display",
+    serif;
+
+  letter-spacing:
+    -0.035em;
+}
+
+.section-intro {
+
+  max-width:
+    700px;
+
+  color:
+    var(--muted);
+
+  margin-top:
+    15px;
+
+  font-size:
+    16px;
+}
+
+
+/* =========================================================
+   EXPERIENCE
+========================================================= */
+
+.split {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr
+    1.8fr;
+
+  gap:
+    55px;
+}
+
+.side-note {
+
+  font:
+    500 12px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--faint);
+
+  line-height:
+    1.9;
+}
+
+.timeline {
+
+  border-top:
+    1px solid var(--line);
+}
+
+.timeline-item {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    150px
+    1fr;
+
+  gap:
+    35px;
+
+  padding:
+    30px 0;
+
+  border-bottom:
+    1px solid var(--line);
+
+  position:
+    relative;
+}
+
+.date {
+
+  font:
+    400 11px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--faint);
+
+  padding-top:
+    5px;
+}
+
+.role {
+
+  font-size:
+    20px;
+
+  font-weight:
+    700;
+}
+
+.org {
+
+  color:
+    var(--accent);
+
+  font-size:
+    13px;
+
+  margin:
+    3px 0 10px;
+
+  font-weight:
+    600;
+}
+
+.desc {
+
+  color:
+    var(--muted);
+
+  font-size:
+    14px;
+
+  max-width:
+    720px;
+}
+
+.bullets {
+
+  margin:
+    12px 0 0 18px;
+
+  color:
+    var(--muted);
+
+  font-size:
+    14px;
+}
+
+.bullets li {
+  margin:
+    6px 0;
+}
+
+.techline {
+
+  display:
+    flex;
+
+  flex-wrap:
+    wrap;
+
+  gap:
+    7px;
+
+  margin-top:
+    13px;
+}
+
+.mini-tag {
+
+  font:
+    400 10px
+    "DM Mono",
+    monospace;
+
+  border:
+    1px solid var(--line);
+
+  padding:
+    5px 8px;
+
+  border-radius:
+    999px;
+
+  color:
+    var(--faint);
+}
+
+
+/* =========================================================
+   PROJECTS
+========================================================= */
+
+.projects {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1.35fr
+    0.9fr;
+
+  gap:
+    20px;
+}
+
+.project {
+
+  background:
+    var(--surface);
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    20px;
+
+  padding:
+    32px;
+
+  box-shadow:
+    var(--shadow);
+
+  transition:
+    0.25s;
+
+  position:
+    relative;
+
+  overflow:
+    hidden;
+}
+
+.project:hover {
+
+  transform:
+    translateY(-5px);
+
+  border-color:
+    var(--accent);
+}
+
+.project.featured {
+
+  grid-row:
+    span 2;
+}
+
+.project::before {
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  right:
+    -80px;
+
+  top:
+    -80px;
+
+  width:
+    220px;
+
+  height:
+    220px;
+
+  background:
+    radial-gradient(
+      circle,
+      var(--accent2),
+      transparent 68%
+    );
+
+  pointer-events:
+    none;
+}
+
+.project-number {
+
+  font:
+    500 10px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--accent);
+
+  letter-spacing:
+    0.1em;
+}
+
+.project h3 {
+
+  font:
+    600 32px / 1.08
+    "Playfair Display",
+    serif;
+
+  margin-top:
+    15px;
+
+  letter-spacing:
+    -0.025em;
+}
+
+.project .label {
+
+  font:
+    500 11px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--accent);
+
+  margin-top:
+    8px;
+}
+
+.project p {
+
+  color:
+    var(--muted);
+
+  font-size:
+    14px;
+
+  margin-top:
+    15px;
+
+  max-width:
+    700px;
+}
+
+.project ul {
+
+  margin:
+    16px 0 0 18px;
+
+  color:
+    var(--muted);
+
+  font-size:
+    13.5px;
+}
+
+.project li {
+
+  margin:
+    7px 0;
+}
+
+.project-tags {
+
+  display:
+    flex;
+
+  flex-wrap:
+    wrap;
+
+  gap:
+    7px;
+
+  margin-top:
+    22px;
+}
+
+.project-actions {
+
+  display:
+    flex;
+
+  gap:
+    9px;
+
+  flex-wrap:
+    wrap;
+
+  margin-top:
+    24px;
+}
+
+
+/* =========================================================
+   ARCHITECTURE DIAGRAM
+========================================================= */
+
+.arch {
+
+  margin-top:
+    24px;
+
+  background:
+    var(--surface2);
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    13px;
+
+  padding:
+    18px;
+
+  overflow:
+    auto;
+}
+
+.arch-title {
+
+  font:
+    500 10px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--accent);
+
+  text-transform:
+    uppercase;
+
+  letter-spacing:
+    0.08em;
+
+  margin-bottom:
+    10px;
+}
+
+.arch pre {
+
+  font:
+    400 11px / 1.7
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--muted);
+}
+
+
+/* =========================================================
+   SKILLS
+========================================================= */
+
+.skills-grid {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  border-top:
+    1px solid var(--line);
+}
+
+.skill-group {
+
+  padding:
+    28px 24px 28px 0;
+
+  border-bottom:
+    1px solid var(--line);
+}
+
+.skill-group:nth-child(even) {
+
+  padding-left:
+    24px;
+
+  border-left:
+    1px solid var(--line);
+}
+
+.skill-group h3 {
+
+  font:
+    500 12px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--accent);
+
+  text-transform:
+    uppercase;
+
+  letter-spacing:
+    0.08em;
+}
+
+.skill-group p {
+
+  color:
+    var(--muted);
+
+  font-size:
+    13px;
+
+  margin:
+    7px 0 13px;
+}
+
+.chips {
+
+  display:
+    flex;
+
+  flex-wrap:
+    wrap;
+
+  gap:
+    7px;
+}
+
+.chip {
+
+  font:
+    400 11px
+    "DM Mono",
+    monospace;
+
+  padding:
+    7px 10px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    999px;
+
+  background:
+    var(--surface2);
+
+  color:
+    var(--muted);
+}
+
+
+/* =========================================================
+   RESEARCH
+========================================================= */
+
+.research-grid {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr
+    1fr;
+
+  gap:
+    20px;
+}
+
+.research-card {
+
+  border:
+    1px solid var(--line);
+
+  background:
+    var(--surface);
+
+  border-radius:
+    18px;
+
+  padding:
+    30px;
+
+  transition:
+    0.25s;
+}
+
+.research-card:hover {
+
+  transform:
+    translateY(-4px);
+
+  border-color:
+    var(--accent);
+}
+
+.research-card .kind {
+
+  font:
+    500 10px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--accent);
+
+  text-transform:
+    uppercase;
+
+  letter-spacing:
+    0.08em;
+}
+
+.research-card h3 {
+
+  font:
+    600 26px
+    "Playfair Display",
+    serif;
+
+  margin:
+    12px 0 8px;
+}
+
+.research-card p {
+
+  color:
+    var(--muted);
+
+  font-size:
+    14px;
+}
+
+.research-card strong {
+  color:
+    var(--text);
+}
+
+
+/* =========================================================
+   EDUCATION
+========================================================= */
+
+.education {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr
+    1fr;
+
+  gap:
+    20px;
+}
+
+.edu-card {
+
+  padding:
+    30px;
+
+  border:
+    1px solid var(--line);
+
+  background:
+    var(--surface);
+
+  border-radius:
+    18px;
+}
+
+.edu-year {
+
+  font:
+    500 11px
+    "DM Mono",
+    monospace;
+
+  color:
+    var(--accent);
+}
+
+.edu-card h3 {
+
+  font:
+    600 23px
+    "Playfair Display",
+    serif;
+
+  margin:
+    12px 0 5px;
+}
+
+.edu-card .school {
+
+  font-size:
+    13px;
+
+  color:
+    var(--accent);
+
+  font-weight:
+    600;
+}
+
+.edu-card p {
+
+  color:
+    var(--muted);
+
+  font-size:
+    14px;
+
+  margin-top:
+    10px;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr
+    0.8fr;
+
+  gap:
+    70px;
+
+  align-items:
+    end;
+}
+
+.contact h2 {
+
+  font:
+    600
+    clamp(42px, 7vw, 78px)
+    / 0.95
+    "Playfair Display",
+    serif;
+
+  letter-spacing:
+    -0.04em;
+}
+
+.contact p {
+
+  max-width:
+    620px;
+
+  color:
+    var(--muted);
+
+  font-size:
+    17px;
+
+  margin-top:
+    20px;
+}
+
+.contact-links {
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  gap:
+    10px;
+}
+
+.contact-link {
+
+  padding:
+    16px 0;
+
+  border-bottom:
+    1px solid var(--line);
+
+  display:
+    flex;
+
+  justify-content:
+    space-between;
+
+  font:
+    500 12px
+    "DM Mono",
+    monospace;
+}
+
+.contact-link span:last-child {
+
+  color:
+    var(--accent);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+
+  padding:
+    28px 0;
+
+  color:
+    var(--faint);
+
+  font:
+    400 11px
+    "DM Mono",
+    monospace;
+}
+
+.footer-inner {
+
+  display:
+    flex;
+
+  justify-content:
+    space-between;
+
+  gap:
+    15px;
+
+  flex-wrap:
+    wrap;
+}
+
+
+/* =========================================================
+   SCROLL ANIMATION
+========================================================= */
+
+.reveal {
+
+  opacity:
+    0;
+
+  transform:
+    translateY(18px);
+
+  transition:
+    opacity 0.65s ease,
+    transform 0.65s ease;
+}
+
+.reveal.visible {
+
+  opacity:
+    1;
+
+  transform:
+    none;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .hero-grid,
+  .split,
+  .projects,
+  .contact {
+
+    grid-template-columns:
+      1fr;
+  }
+
+  .hero {
+
+    padding:
+      70px 0;
+  }
+
+  .hero h1 {
+
+    font-size:
+      clamp(
+        58px,
+        18vw,
+        90px
+      );
+  }
+
+  .hero-note {
+
+    margin-top:
+      10px;
+  }
+
+  .section-head {
+
+    grid-template-columns:
+      1fr;
+
+    gap:
+      12px;
+  }
+
+  .skills-grid,
+  .research-grid,
+  .education {
+
+    grid-template-columns:
+      1fr;
+  }
+
+  .skill-group:nth-child(even) {
+
+    padding-left:
+      0;
+
+    border-left:
+      0;
+  }
+
+  .timeline-item {
+
+    grid-template-columns:
+      1fr;
+
+    gap:
+      7px;
+  }
+
+  .project.featured {
+
+    grid-row:
+      auto;
+  }
+
+  .nav-right a:nth-child(-n+2) {
+
+    display:
+      none;
+  }
+}
+
+
+@media (max-width: 520px) {
+
+  .wrap {
+
+    width:
+      min(
+        var(--max),
+        calc(100% - 30px)
+      );
+  }
+
+  .hero {
+
+    padding:
+      55px 0;
+  }
+
+  .hero-lead {
+
+    font-size:
+      18px;
+  }
+
+  .project {
+
+    padding:
+      24px;
+  }
+
+  .section-title {
+
+    font-size:
+      40px;
+  }
+
+  section {
+
+    padding:
+      65px 0;
+  }
+
+  .nav-right a {
+
+    display:
+      none;
+  }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+
+<nav>
+
+  <div class="wrap nav-inner">
+
+    <a href="#top" class="brand">
+      SC.
+    </a>
+
+    <div class="nav-right">
+
+      <a href="#experience">
+        Experience
+      </a>
+
+      <a href="#projects">
+        Projects
+      </a>
+
+      <a href="#skills">
+        Skills
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/shreya-chauhan-sc7124/"
+        target="_blank"
+        rel="noopener"
+      >
+        LinkedIn ↗
+      </a>
+
+      <a
+        href="https://github.com/shreyachauhan"
+        target="_blank"
+        rel="noopener"
+      >
+        GitHub ↗
+      </a>
+
+      <button
+        class="theme"
+        id="theme"
+        aria-label="Toggle dark mode"
+      >
+        ◐
+      </button>
+
+    </div>
+
+  </div>
+
+</nav>
+
+
+<main id="top">
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<header class="hero">
+
+  <div class="wrap hero-grid reveal">
+
+    <div>
+
+      <div class="eyebrow">
+        AI & Software Developer ·
+        Electronics & Telecommunication Engineer
+      </div>
+
+
+      <h1>
+        Shreya
+        <span>
+          Chauhan.
+        </span>
+      </h1>
+
+
+      <p class="hero-lead">
+
+        I build intelligent applications and practical
+        software systems — from RAG and LLM agents
+        to web applications and connected IoT products.
+
+      </p>
+
+
+      <div class="hero-tags">
+
+        <span class="tag">
+          Generative AI
+        </span>
+
+        <span class="tag">
+          RAG
+        </span>
+
+        <span class="tag">
+          AI Agents
+        </span>
+
+        <span class="tag">
+          Tool Calling
+        </span>
+
+        <span class="tag">
+          Python
+        </span>
+
+        <span class="tag">
+          Web Development
+        </span>
+
+        <span class="tag">
+          IoT
+        </span>
+
+      </div>
+
+
+      <div class="hero-actions">
+
+        <a
+          class="btn primary"
+          href="#projects"
+        >
+          Explore my work ↓
+        </a>
+
+        <a
+          class="btn"
+          href="mailto:chauhanshreyaa7@gmail.com"
+        >
+          Get in touch ↗
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="hero-note">
+
+      Engineering student with a
+      hardware-to-software background.
+
+      <br><br>
+
+      My strongest work sits where
+      AI, software and real-world systems
+      meet — with research experience in
+      IoT and a growing focus on AI
+      application engineering.
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- =========================================================
+     EXPERIENCE
+========================================================= -->
+
+<section id="experience">
+
+  <div class="wrap reveal">
+
+    <div class="section-head">
+
+      <div class="section-index">
+        01 / EXPERIENCE
+      </div>
+
+      <div>
+
+        <h2 class="section-title">
+          Experience & leadership
+        </h2>
+
+        <p class="section-intro">
+
+          A progression from hands-on software
+          and technical training into project
+          leadership, research, and AI-focused
+          development.
+
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="split">
+
+
+      <div class="side-note">
+
+        I care about what gets built,
+        how it works, and whether
+        another person can actually use it.
+
+      </div>
+
+
+      <div class="timeline">
+
+
+        <!-- EXPERIENCE 01 -->
+
+        <div class="timeline-item">
+
+          <div class="date">
+            JUL–AUG 2022
+          </div>
+
+          <div>
+
+            <div class="role">
+              Industrial Trainee
+            </div>
+
+            <div class="org">
+              Maverick Den · via VPM's Polytechnic
+            </div>
+
+            <div class="desc">
+
+              Worked on a domain management
+              system and gained practical exposure
+              to software development, databases,
+              testing, and deployment workflows.
+
+            </div>
+
+
+            <ul class="bullets">
+
+              <li>
+                Built CRUD functionality using
+                HTML, CSS, ASP and SQL.
+              </li>
+
+              <li>
+                Worked with FileZilla for FTP access
+                and Microsoft Access for database
+                connectivity.
+              </li>
+
+              <li>
+                Performed manual testing and QA
+                within an SDLC-oriented workflow.
+              </li>
+
+            </ul>
+
+
+            <div class="techline">
+
+              <span class="mini-tag">
+                HTML
+              </span>
+
+              <span class="mini-tag">
+                CSS
+              </span>
+
+              <span class="mini-tag">
+                ASP
+              </span>
+
+              <span class="mini-tag">
+                SQL
+              </span>
+
+              <span class="mini-tag">
+                QA
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- EXPERIENCE 02 -->
+
+        <div class="timeline-item">
+
+          <div class="date">
+            2026
+          </div>
+
+          <div>
+
+            <div class="role">
+              Technical Head
+            </div>
+
+            <div class="org">
+              Tantraverse · College Technical Fest
+            </div>
+
+            <div class="desc">
+
+              Contributed to the technical planning
+              and execution of Tantraverse 2026,
+              coordinating technical activities
+              and student teams.
+
+            </div>
+
+
+            <div class="techline">
+
+              <span class="mini-tag">
+                Technical Leadership
+              </span>
+
+              <span class="mini-tag">
+                Event Execution
+              </span>
+
+              <span class="mini-tag">
+                Team Coordination
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- EXPERIENCE 03 -->
+
+        <div class="timeline-item">
+
+          <div class="date">
+            ONGOING
+          </div>
+
+          <div>
+
+            <div class="role">
+              Technical Community Member
+            </div>
+
+            <div class="org">
+              IETE ISF
+            </div>
+
+            <div class="desc">
+
+              Participating in student technical
+              activities and engineering initiatives,
+              including event and project-related work.
+
+            </div>
+
+
+            <div class="techline">
+
+              <span class="mini-tag">
+                IETE ISF
+              </span>
+
+              <span class="mini-tag">
+                Technical Activities
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     PROJECTS
+========================================================= -->
+
+<section id="projects">
+
+  <div class="wrap reveal">
+
+    <div class="section-head">
+
+      <div class="section-index">
+        02 / SELECTED WORK
+      </div>
+
+      <div>
+
+        <h2 class="section-title">
+          Projects that show how I think
+        </h2>
+
+        <p class="section-intro">
+
+          I prefer projects with a real problem,
+          a clear technical decision, and enough
+          engineering depth to explain why the
+          system works.
+
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="projects">
+
+
+      <!-- =====================================================
+           SUPPORTSENSE AI
+      ====================================================== -->
+
+      <article class="project featured">
+
+        <div class="project-number">
+          01 · FEATURED
+        </div>
+
+
+        <h3>
+          SupportSense AI
+        </h3>
+
+
+        <div class="label">
+          AI Customer Support Agent ·
+          RAG · Agentic Tool Calling · CometChat
+        </div>
+
+
+        <p>
+
+          An AI customer-support agent designed
+          to retrieve grounded information,
+          perform real actions, and escalate
+          to human support instead of behaving
+          like a scripted keyword chatbot.
+
+        </p>
+
+
+        <ul>
+
+          <li>
+
+            <strong>RAG:</strong>
+            retrieves relevant support-document
+            context before answering.
+
+          </li>
+
+          <li>
+
+            <strong>Native tool calling:</strong>
+            exposes knowledge search, order lookup
+            and ticket creation as tools and lets
+            the model decide which one to use.
+
+          </li>
+
+          <li>
+
+            <strong>Real actions:</strong>
+            order information comes from structured
+            data rather than model guesses.
+
+          </li>
+
+          <li>
+
+            <strong>Human escalation:</strong>
+            support-ticket workflows provide a path
+            to human assistance.
+
+          </li>
+
+          <li>
+
+            <strong>CometChat:</strong>
+            the customer-facing chat experience is
+            designed around the CometChat SDK.
+
+          </li>
+
+        </ul>
+
+
+        <!-- ARCHITECTURE -->
+
+        <div class="arch">
+
+          <div class="arch-title">
+            Agent architecture
+          </div>
+
+<pre>
+User
+  ↓
+CometChat UI
+  ↓
+Gemini Agent
+  │
+  ├──────────────┬──────────────┐
+  ↓              ↓              ↓
+RAG Tool     Order Tool     Ticket Tool
+  │              │              │
+  ↓              ↓              ↓
+Vector DB      Order DB      Ticket DB
+  │              │              │
+  └──────────────┴──────────────┘
+                 ↓
+            Tool Results
+                 ↓
+           Final Response
+</pre>
+
+        </div>
+
+
+        <!-- TECHNOLOGIES -->
+
+        <div class="project-tags">
+
+          <span class="chip">
+            Python
+          </span>
+
+          <span class="chip">
+            Gemini
+          </span>
+
+          <span class="chip">
+            RAG
+          </span>
+
+          <span class="chip">
+            Vector DB
+          </span>
+
+          <span class="chip">
+            Function Calling
+          </span>
+
+          <span class="chip">
+            CometChat SDK
+          </span>
+
+          <span class="chip">
+            FastAPI
+          </span>
+
+        </div>
+
+
+        <div class="project-actions">
+
+          <a
+            class="btn"
+            href="https://github.com/shreyachauhan"
+            target="_blank"
+            rel="noopener"
+          >
+            GitHub ↗
+          </a>
+
+          <a
+            class="btn"
+            href="mailto:chauhanshreyaa7@gmail.com?subject=SupportSense%20AI"
+          >
+            Ask about the project →
+          </a>
+
+        </div>
+
+      </article>
+
+
+      <!-- =====================================================
+           RAG PDF
+      ====================================================== -->
+
+      <article class="project">
+
+        <div class="project-number">
+          02
+        </div>
+
+
+        <h3>
+          AI-Powered RAG PDF Intelligence
+        </h3>
+
+
+        <div class="label">
+          Generative AI · Document QA
+        </div>
+
+
+        <p>
+
+          A document-question-answering
+          application that turns uploaded PDFs
+          into searchable knowledge and generates
+          responses grounded in retrieved context.
+
+        </p>
+
+
+        <ul>
+
+          <li>
+            Recursive document chunking
+            with LangChain.
+          </li>
+
+          <li>
+            Dense embeddings and similarity
+            search using ChromaDB.
+          </li>
+
+          <li>
+            Gemini-based grounded generation.
+          </li>
+
+          <li>
+            Streamlit interface for document
+            upload and interaction.
+          </li>
+
+        </ul>
+
+
+        <div class="project-tags">
+
+          <span class="chip">
+            Python
+          </span>
+
+          <span class="chip">
+            LangChain
+          </span>
+
+          <span class="chip">
+            ChromaDB
+          </span>
+
+          <span class="chip">
+            Gemini
+          </span>
+
+          <span class="chip">
+            Streamlit
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <!-- =====================================================
+           SMART HEALTH CRADLE
+      ====================================================== -->
+
+      <article class="project">
+
+        <div class="project-number">
+          03
+        </div>
+
+
+        <h3>
+          AI-Enabled Smart Health Cradle
+        </h3>
+
+
+        <div class="label">
+          IoT · ML · Embedded Systems · Research
+        </div>
+
+
+        <p>
+
+          An IoT-enabled infant monitoring
+          and automated cradle system combining
+          embedded sensing, machine learning
+          experimentation, wireless connectivity
+          and cloud monitoring.
+
+        </p>
+
+
+        <ul>
+
+          <li>
+            STM32-based sensor monitoring
+            and control.
+          </li>
+
+          <li>
+            ESP8266 wireless telemetry
+            and Blynk cloud connectivity.
+          </li>
+
+          <li>
+            Temperature, pulse, humidity,
+            moisture and sound-related monitoring.
+          </li>
+
+          <li>
+            Automated servo-based cradle movement.
+          </li>
+
+          <li>
+            Presented at the University of Mumbai
+            Aavishkar research convention.
+          </li>
+
+        </ul>
+
+
+        <div class="project-tags">
+
+          <span class="chip">
+            STM32
+          </span>
+
+          <span class="chip">
+            ESP8266
+          </span>
+
+          <span class="chip">
+            C/C++
+          </span>
+
+          <span class="chip">
+            Python
+          </span>
+
+          <span class="chip">
+            Blynk
+          </span>
+
+          <span class="chip">
+            ML
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <!-- =====================================================
+           GLAM BY AJ
+      ====================================================== -->
+
+      <article class="project">
+
+        <div class="project-number">
+          04
+        </div>
+
+
+        <h3>
+          Glam By AJ
+        </h3>
+
+
+        <div class="label">
+          Web Application · Booking Platform
+        </div>
+
+
+        <p>
+
+          A salon booking platform focused
+          on customer appointments,
+          administrative operations,
+          appointment communication
+          and database integration.
+
+        </p>
+
+
+        <ul>
+
+          <li>
+            Dynamic appointment scheduling
+            and customer booking interface.
+          </li>
+
+          <li>
+            Administrative management
+            functionality.
+          </li>
+
+          <li>
+            Email appointment confirmation.
+          </li>
+
+          <li>
+            Relational database integration.
+          </li>
+
+        </ul>
+
+
+        <div class="project-tags">
+
+          <span class="chip">
+            HTML5
+          </span>
+
+          <span class="chip">
+            CSS3
+          </span>
+
+          <span class="chip">
+            JavaScript
+          </span>
+
+          <span class="chip">
+            PHP
+          </span>
+
+          <span class="chip">
+            MySQL
+          </span>
+
+        </div>
+
+      </article>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     SKILLS
+========================================================= -->
+
+<section id="skills">
+
+  <div class="wrap reveal">
+
+    <div class="section-head">
+
+      <div class="section-index">
+        03 / SKILLS
+      </div>
+
+      <div>
+
+        <h2 class="section-title">
+          Skills & expertise
+        </h2>
+
+        <p class="section-intro">
+
+          A practical stack spanning AI
+          applications, software development,
+          data, web technologies, and embedded
+          systems.
+
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="skills-grid">
+
+
+      <!-- AI -->
+
+      <div class="skill-group">
+
+        <h3>
+          AI & Generative AI
+        </h3>
+
+        <p>
+          Building grounded AI applications
+          and agentic workflows.
+        </p>
+
+        <div class="chips">
+
+          <span class="chip">Python</span>
+          <span class="chip">RAG</span>
+          <span class="chip">LLM Applications</span>
+          <span class="chip">AI Agents</span>
+          <span class="chip">Gemini API</span>
+          <span class="chip">LangChain</span>
+          <span class="chip">ChromaDB</span>
+          <span class="chip">Vector Search</span>
+          <span class="chip">Prompt Engineering</span>
+
+        </div>
+
+      </div>
+
+
+      <!-- PROGRAMMING -->
+
+      <div class="skill-group">
+
+        <h3>
+          Programming & Web
+        </h3>
+
+        <p>
+          Core programming and user-facing
+          software development.
+        </p>
+
+        <div class="chips">
+
+          <span class="chip">Java</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">PHP</span>
+          <span class="chip">SQL</span>
+        </div>
+
+      </div>
+
+
+      <!-- DATA -->
+
+      <div class="skill-group">
+
+        <h3>
+          Data & Analytics
+        </h3>
+
+        <p>
+          Working with data, analysis and
+          machine-learning workflows.
+        </p>
+
+        <div class="chips">
+
+          <span class="chip">SQL</span>
+          <span class="chip">Power BI</span>
+          <span class="chip">Scikit-learn</span>
+          <span class="chip">MATLAB</span>
+        </div>
+
+      </div>
+
+
+      <!-- IOT -->
+
+      <div class="skill-group">
+
+        <h3>
+          Embedded & IoT
+        </h3>
+
+        <p>
+          Engineering connected systems
+          from sensors to cloud telemetry.
+        </p>
+
+        <div class="chips">
+
+          <span class="chip">STM32</span>
+          <span class="chip">ESP8266</span>
+          <span class="chip">C/C++</span>
+          <span class="chip">Blynk</span>
+          <span class="chip">Sensors</span>
+          <span class="chip">IoT Systems</span>
+        </div>
+
+      </div>
+
+
+      <!-- TOOLS -->
+
+      <div class="skill-group">
+
+        <h3>
+          Developer Tools
+        </h3>
+
+        <p>
+          Tools used to build, test and
+          ship projects.
+        </p>
+
+        <div class="chips">
+
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">VS Code</span>
+          <span class="chip">Arduino IDE</span>
+          <span class="chip">eSim</span>
+
+        </div>
+
+      </div>
+
+
+      <!-- COMPUTER SCIENCE -->
+
+      <div class="skill-group">
+
+        <h3>
+          Computer Science
+        </h3>
+
+        <p>
+          Foundational concepts behind
+          the software I build.
+        </p>
+
+        <div class="chips">
+
+          <span class="chip">DSA</span>
+          <span class="chip">DBMS</span>
+          <span class="chip">Operating Systems</span>
+          <span class="chip">Computer Networks</span>
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     RESEARCH & RECOGNITION
+========================================================= -->
+
+<section id="research">
+
+  <div class="wrap reveal">
+
+    <div class="section-head">
+
+      <div class="section-index">
+        04 / RESEARCH
+      </div>
+
+      <div>
+
+        <h2 class="section-title">
+          Research & recognition
+        </h2>
+
+        <p class="section-intro">
+
+          Work beyond coursework —
+          research publication, convention
+          presentation, technical leadership
+          and engineering community participation.
+
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="research-grid">
+
+
+      <!-- PUBLICATION -->
+
+      <article class="research-card">
+
+        <div class="kind">
+          Research publication
+        </div>
+
+        <h3>
+          IoT-based Smart Baby Cradle
+        </h3>
+
+        <p>
+
+          Published research based on the
+          sensor-driven smart cradle system
+          and its IoT architecture, extending
+          the project beyond a prototype into
+          documented research work.
+
+        </p>
+
+        <div class="project-tags">
+
+          <span class="chip">
+            IoT
+          </span>
+
+          <span class="chip">
+            STM32
+          </span>
+
+          <span class="chip">
+            ESP8266
+          </span>
+
+          <span class="chip">
+            Health Monitoring
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <!-- AAVISHKAR -->
+
+      <article class="research-card">
+
+        <div class="kind">
+          University of Mumbai · Aavishkar
+        </div>
+
+        <h3>
+          Smart Health Cradle System using STM32
+        </h3>
+
+        <p>
+
+          Presented the project at the
+
+          <strong>
+            20th Aavishkar –
+            Inter-Collegiate / Institute /
+            Department Research Convention
+          </strong>
+
+          final round.
+
+        </p>
+
+        <div class="project-tags">
+
+          <span class="chip">
+            Research Presentation
+          </span>
+
+          <span class="chip">
+            Embedded Systems
+          </span>
+
+          <span class="chip">
+            IoT
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <!-- TANTRAVERSE -->
+
+      <article class="research-card">
+
+        <div class="kind">
+          Technical leadership
+        </div>
+
+        <h3>
+          Tantraverse 2026
+        </h3>
+
+        <p>
+
+          Contributed as Technical Head
+          to the college technical fest,
+          coordinating technical activities,
+          execution and student teams.
+
+        </p>
+
+        <div class="project-tags">
+
+          <span class="chip">
+            Leadership
+          </span>
+
+          <span class="chip">
+            Coordination
+          </span>
+
+          <span class="chip">
+            Technical Events
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <!-- COMMUNITY -->
+
+      <article class="research-card">
+
+        <div class="kind">
+          Technical community
+        </div>
+
+        <h3>
+          IETE ISF & IEEE activities
+        </h3>
+
+        <p>
+
+          Participated in technical-community
+          initiatives and events, including
+          IETE ISF activities and IEEE
+          technical innovation programs.
+
+        </p>
+
+        <div class="project-tags">
+
+          <span class="chip">
+            IETE ISF
+          </span>
+
+          <span class="chip">
+            IEEE
+          </span>
+
+          <span class="chip">
+            Technical Community
+          </span>
+
+        </div>
+
+      </article>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     EDUCATION
+========================================================= -->
+
+<section id="education">
+
+  <div class="wrap reveal">
+
+    <div class="section-head">
+
+      <div class="section-index">
+        05 / EDUCATION
+      </div>
+
+      <div>
+
+        <h2 class="section-title">
+          Academic foundation
+        </h2>
+
+        <p class="section-intro">
+
+          Electronics and telecommunication
+          engineering with an earlier foundation
+          in information technology.
+
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="education">
+
+
+      <!-- DEGREE -->
+
+      <article class="edu-card">
+
+        <div class="edu-year">
+          2026 · PURSUING
+        </div>
+
+        <h3>
+          B.E. Electronics & Telecommunication
+        </h3>
+
+        <div class="school">
+          Shree L.R. Tiwari College of Engineering
+        </div>
+
+        <p>
+
+          Engineering studies with project
+          work across embedded systems,
+          IoT, machine learning, AI applications
+          and software development.
+
+        </p>
+
+      </article>
+
+
+      <!-- DIPLOMA -->
+
+      <article class="edu-card">
+
+        <div class="edu-year">
+          2021 – 2023
+        </div>
+
+        <h3>
+          Diploma in Information Technology
+        </h3>
+
+        <div class="school">
+          VPM's Polytechnic, Thane
+        </div>
+
+        <p>
+
+          Foundation in programming,
+          databases, web development,
+          information technology and
+          software engineering concepts.
+
+        </p>
+
+      </article>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section id="contact">
+
+  <div class="wrap reveal contact">
+
+
+    <div>
+
+      <div class="section-index">
+        06 / CONTACT
+      </div>
+
+
+      <h2>
+        Let's build something useful.
+      </h2>
+
+
+      <p>
+
+        I'm interested in AI, software
+        development, intelligent applications
+        and engineering projects where I can
+        learn quickly and contribute meaningfully.
+
+      </p>
+
+
+      <div class="hero-actions">
+
+        <a
+          class="btn primary"
+          href="mailto:chauhanshreyaa7@gmail.com"
+        >
+          Email me ↗
+        </a>
+
+
+        <a
+          class="btn"
+          href="https://www.linkedin.com/in/shreya-chauhan-sc7124/"
+          target="_blank"
+          rel="noopener"
+        >
+          LinkedIn ↗
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="contact-links">
+
+
+      <a
+        class="contact-link"
+        href="mailto:chauhanshreyaa7@gmail.com"
+      >
+
+        <span>
+          Email
+        </span>
+
+        <span>
+          chauhanshreyaa7@gmail.com ↗
+        </span>
+
+      </a>
+
+
+      <a
+        class="contact-link"
+        href="https://www.linkedin.com/in/shreya-chauhan-sc7124/"
+        target="_blank"
+        rel="noopener"
+      >
+
+        <span>
+          LinkedIn
+        </span>
+
+        <span>
+          Profile ↗
+        </span>
+
+      </a>
+
+
+      <a
+        class="contact-link"
+        href="https://github.com/shreyachauhan"
+        target="_blank"
+        rel="noopener"
+      >
+
+        <span>
+          GitHub
+        </span>
+
+        <span>
+          Projects ↗
+        </span>
+
+      </a>
+
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+  <div class="wrap footer-inner">
+
+    <span>
+      © 2026 Shreya Chauhan
+    </span>
+
+    <span>
+      AI · Software · IoT · Research
+    </span>
+
+  </div>
+
+</footer>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+const root =
+  document.documentElement;
+
+const theme =
+  document.getElementById("theme");
+
+const savedTheme =
+  localStorage.getItem("theme");
+
+
+if (
+  savedTheme === "dark" ||
+  (
+    !savedTheme &&
+    window.matchMedia(
+      "(prefers-color-scheme: dark)"
+    ).matches
+  )
+) {
+
+  root.classList.add("dark");
+
+}
+
+
+/* Toggle theme */
+
+theme.addEventListener(
+  "click",
+  () => {
+
+    root.classList.toggle("dark");
+
+    localStorage.setItem(
+      "theme",
+      root.classList.contains("dark")
+        ? "dark"
+        : "light"
+    );
+
+  }
+);
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+const observer =
+  new IntersectionObserver(
+    (entries) => {
+
+      entries.forEach(
+        (entry) => {
+
+          if (
+            entry.isIntersecting
+          ) {
+
+            entry.target.classList.add(
+              "visible"
+            );
+
+          }
+
+        }
+      );
+
+    },
+    {
+      threshold: 0.08
+    }
+  );
+
+
+document
+  .querySelectorAll(".reveal")
+  .forEach(
+    (element) => {
+
+      observer.observe(element);
+
+    }
+  );
+
+
+/* =========================================================
+   CLOSE MOBILE MENU / EXTRA SAFETY
+========================================================= */
+
+document
+  .querySelectorAll('a[href^="#"]')
+  .forEach(
+    (link) => {
+
+      link.addEventListener(
+        "click",
+        () => {
+
+          const target =
+            document.querySelector(
+              link.getAttribute("href")
+            );
+
+          if (target) {
+
+            setTimeout(
+              () => {
+
+                target.scrollIntoView({
+                  behavior: "smooth",
+                  block: "start"
+                });
+
+              },
+              0
+            );
+
+          }
+
+        }
+      );
+
+    }
+  );
+
+</script>
+
+
+</body>
+</html>
